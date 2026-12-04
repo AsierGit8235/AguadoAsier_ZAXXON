@@ -93,7 +93,11 @@ public class PlayerManager : MonoBehaviour
         {
             alive = false;
             moveSpeed = 0;
+            inputActions.Player.Disable();
+            Invoke("GO", 4f);
         }
+
+
     }
 
     private void OnEnable()
