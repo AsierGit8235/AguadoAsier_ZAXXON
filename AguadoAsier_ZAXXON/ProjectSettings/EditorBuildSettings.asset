@@ -6,8 +6,14 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/_MyAssets/00_Scenes/AguadoAsier_ZAXXON.unity
+    guid: 4efc1b889d4deff46a73159bb3a0b6df
+  - enabled: 1
+    path: Assets/_MyAssets/00_Scenes/Ajustes.unity
+    guid: 79a35d3d102a48f4497f5411acdfdd57
+  - enabled: 1
+    path: Assets/_MyAssets/00_Scenes/Menu.unity
+    guid: 721a4a94151a5a04fb5833c500bd6f2d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
