@@ -13,6 +13,11 @@ public class MenuManager : MonoBehaviour
         SceneManager.LoadScene("Menu");
     }
 
+    public void AbrirAjustes()
+    {
+        SceneManager.LoadScene("Ajustes");
+    }
+
     public void SalirJuego()
     {
         Application.Quit();
